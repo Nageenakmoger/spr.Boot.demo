@@ -1,0 +1,54 @@
+package com.example.spr.Boot.demo;
+
+public class Student {
+	int roll;
+	String name;
+	double cgpa;
+	String branch;
+	
+	public Student(int roll, String name, double cgpa, String branch) {
+		super();
+		this.roll = roll;
+		this.name = name;
+		this.cgpa = cgpa;
+		this.branch = branch;
+	}
+
+	public int getRoll() {
+		return roll;
+	}
+
+	public void setRoll(int roll) {
+		this.roll = roll;
+	}
+
+	public String getName() {
+		return name;
+	}
+
+	public void setName(String name) {
+		this.name = name;
+	}
+
+	public double getCgpa() {
+		return cgpa;
+	}
+
+	public void setCgpa(double cgpa) {
+		this.cgpa = cgpa;
+	}
+
+	public String getBranch() {
+		return branch;
+	}
+
+	public void setBranch(String branch) {
+		this.branch = branch;
+	}
+
+	@Override
+	public String toString() {
+		return "Student [roll=" + roll + ", name=" + name + ", cgpa=" + cgpa + ", branch=" + branch + "]";
+	}
+	
+}
